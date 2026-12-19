@@ -2,6 +2,9 @@ name: scan-images
 on:
   pull_request:
     paths: ['docker/services/**']
+permissions:
+  contents: read
+  packages: read
 jobs:
   trivy:
     runs-on: ubuntu-latest
