@@ -5,7 +5,7 @@ networks:
 
 services:
   n8n:
-    image: n8nio/n8n:3.7.4-f7b5fc4
+    image: n8nio/n8n:3.7.4-f7b5fc4@sha256:4081c664e5529bf7c67ef82a95c843a3d2ab7e338f710e8ce6c69d4719e0105c
     container_name: n8n
     restart: unless-stopped
     networks:
@@ -28,7 +28,7 @@ services:
       - /opt/n8n/data:/home/node/.n8n
       
   cloudflared:
-    image: cloudflare/cloudflared:2052-73fc76dfd2d2
+    image: cloudflare/cloudflared:2052-73fc76dfd2d2@sha256:1984c699f48667554b8249e4f4953bf3d217ec20a9f6974a3770fb79712087e4
     container_name: cloudflared
     restart: unless-stopped
     networks:
