@@ -1,6 +1,6 @@
 services:
   go2rtc:
-    image: ghcr.io/alexxit/go2rtc:1.11.0
+    image: ghcr.io/alexxit/go2rtc:1.11.0@sha256:9d36e11da12b098efae2342c50f11e4531874762f4b275151ddb23fe8f3e2a81
     container_name: go2rtc
     restart: unless-stopped
     network_mode: host
@@ -17,7 +17,7 @@ services:
         max-file: "3"
 
   homeassistant:
-    image: ghcr.io/home-assistant/home-assistant:2026.12.2
+    image: ghcr.io/home-assistant/home-assistant:2026.12.2@sha256:03c0f60f78b6957be16883a996aca11ba3b8bb9cdde4110e6f926a85cdcb2c6d
     container_name: homeassistant
     restart: unless-stopped
     privileged: true
