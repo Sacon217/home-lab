@@ -11,7 +11,7 @@
   
   services:
     pihole:
-      image: pihole/pihole:latest
+      image: pihole/pihole:2026.11.0
       container_name: pihole
       restart: unless-stopped
       networks:
@@ -45,7 +45,7 @@
           max-file: "3"
   
     npm:
-      image: jc21/nginx-proxy-manager:latest
+      image: jc21/nginx-proxy-manager:2.17.1
       container_name: npm
       depends_on: [pihole]
       networks:
@@ -69,7 +69,7 @@
           max-file: "3"
     
     beszel:
-      image: henrygd/beszel:latest
+      image: henrygd/beszel:0.21.2
       container_name: beszel
       restart: unless-stopped
       depends_on: [npm]

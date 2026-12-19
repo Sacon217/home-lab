@@ -5,7 +5,7 @@ networks:
 
 services:
   n8n:
-    image: n8nio/n8n:latest
+    image: n8nio/n8n:3.7.4-f7b5fc4
     container_name: n8n
     restart: unless-stopped
     networks:
@@ -28,7 +28,7 @@ services:
       - /opt/n8n/data:/home/node/.n8n
       
   cloudflared:
-    image: cloudflare/cloudflared:latest
+    image: cloudflare/cloudflared:2052-73fc76dfd2d2
     container_name: cloudflared
     restart: unless-stopped
     networks:
