@@ -1,10 +1,6 @@
 services:
   grafana:
-<<<<<<< HEAD
-    image: grafana/grafana-enterprise:13.4.0
-=======
     image: grafana/grafana-enterprise:13.4.0@sha256:a57df624913e2ac2895b5dc7106064a17f3641a4dd410941e3696000a6583f9e
->>>>>>> de1dba5a21e17216c7d8feb126f03cad6baeafc0
     container_name: grafana
     restart: unless-stopped
     dns:

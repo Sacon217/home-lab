@@ -5,11 +5,7 @@ networks:
 
 services:
   n8n:
-<<<<<<< HEAD
-    image: n8nio/n8n:3.6.8
-=======
     image: n8nio/n8n:3.6.8@sha256:4081c664e5529bf7c67ef82a95c843a3d2ab7e338f710e8ce6c69d4719e0105c
->>>>>>> de1dba5a21e17216c7d8feb126f03cad6baeafc0
     container_name: n8n
     restart: unless-stopped
     networks:

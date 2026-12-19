@@ -91,12 +91,7 @@ services:
         ipv4_address: 172.60.0.15
 
   seerr:
-<<<<<<< HEAD
-    image: ghcr.io/seerr-team/seerr:v3.5.2
-
-=======
     image: ghcr.io/seerr-team/seerr:latest@sha256:aadee014b40e28cf9aa4928bc9d1183a6eb08f8c44d543cddc9efdcb16549be2
->>>>>>> de1dba5a21e17216c7d8feb126f03cad6baeafc0
     init: true
     container_name: seerr
     environment:
@@ -119,11 +114,7 @@ services:
         ipv4_address: 172.60.0.20
 
   bazarr:
-<<<<<<< HEAD
-    image: lscr.io/linuxserver/bazarr:1.6.3
-=======
     image: lscr.io/linuxserver/bazarr:latest@sha256:eadd15749fabef3d6a8e4c65488bf71ee4df82e16c8bc7a030abedb0078d3fdb
->>>>>>> de1dba5a21e17216c7d8feb126f03cad6baeafc0
     container_name: bazarr
     environment:
       - PUID=${PUID}
@@ -141,11 +132,7 @@ services:
         ipv4_address: 172.60.0.16
 
   prowlarr:
-<<<<<<< HEAD
-    image: lscr.io/linuxserver/prowlarr:version-3.1.0.5799
-=======
     image: lscr.io/linuxserver/prowlarr:latest@sha256:1aa1afd6c10534389d0659d61108d9a5a983dff0e7e03e39c93b53a64c2df0e0
->>>>>>> de1dba5a21e17216c7d8feb126f03cad6baeafc0
     container_name: prowlarr
     environment:
       - PUID=${PUID}
@@ -162,11 +149,7 @@ services:
         ipv4_address: 172.60.0.17
 
   cloudflared:
-<<<<<<< HEAD
-    image: cloudflare/cloudflared:2026.12.2
-=======
     image: cloudflare/cloudflared:2026.12.2@sha256:1984c699f48667554b8249e4f4953bf3d217ec20a9f6974a3770fb79712087e4
->>>>>>> de1dba5a21e17216c7d8feb126f03cad6baeafc0
     container_name: cloudflared
     restart: unless-stopped
     networks:
