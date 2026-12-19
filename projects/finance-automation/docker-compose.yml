@@ -14,7 +14,11 @@ services:
       - finance_db
 
   finance-api:
-    image: python:3.16.0a3-slim@sha256:381e4ea1a9c4be61c5b5d502a588d7392b889619c9c816ad41f8f2b28c94adbe
+<<<<<<< HEAD
+    image: python:3.15.3-slim
+=======
+    image: python:3.15.3-slim@sha256:381e4ea1a9c4be61c5b5d502a588d7392b889619c9c816ad41f8f2b28c94adbe
+>>>>>>> de1dba5a21e17216c7d8feb126f03cad6baeafc0
     container_name: finance-api
     restart: unless-stopped
     environment:

@@ -11,7 +11,11 @@ configs:
 
 services:
   prometheus:
-    image: prom/prometheus:latest@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c
+<<<<<<< HEAD
+    image: prom/prometheus:v3.17.0
+=======
+    image: prom/prometheus:v3.17.0@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c
+>>>>>>> de1dba5a21e17216c7d8feb126f03cad6baeafc0
     container_name: prometheus
     dns:
       - 192.168.100.52
@@ -29,7 +33,11 @@ services:
       - cadvisor
 
   cadvisor:
+<<<<<<< HEAD
+    image: gcr.io/cadvisor/cadvisor:v0.55.1
+=======
     image: gcr.io/cadvisor/cadvisor:latest@sha256:3de2bd5203120b866d74a9b283b2ffb8ec382fbf9dc321814700c6ea6f44ec57
+>>>>>>> de1dba5a21e17216c7d8feb126f03cad6baeafc0
     container_name: cadvisor
     ports:
       - 8084:8084
@@ -44,7 +52,11 @@ services:
       - redis
 
   redis:
+<<<<<<< HEAD
+    image: redis:8.12.2
+=======
     image: redis:latest@sha256:f0f308ce3b9a22a57e11df9e8d7fdfc48daf4351c3ca3d2c017a2fb0e9df071a
+>>>>>>> de1dba5a21e17216c7d8feb126f03cad6baeafc0
     container_name: redis
     ports:
       - 6379:6379
