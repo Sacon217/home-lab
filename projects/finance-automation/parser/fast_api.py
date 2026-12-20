@@ -67,9 +67,9 @@ def parse_html(items: List[EmailItem], _key: str = Depends(verify_api_key)):
                 raise ValueError(f"No mapped parser for sender: {item}")
             transactions.append(parser_fn(html))
 
-    except Exception as e:
-        logger.error(f"Error encountered: {e}")
-        return JSONResponse(status_code=422, content={"message": str(e)})
+    except Exception:
+        logger.exception("Error encountered while parsing items")
+        return JSONResponse(status_code=422, content={"message": "Unable to parse provided items"})
 
     if len(transactions) == 0:
         return JSONResponse(status_code=400, content={"message": "No items parsed"})
