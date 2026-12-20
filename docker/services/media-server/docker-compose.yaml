@@ -73,7 +73,7 @@ services:
         ipv4_address: 172.60.0.14
 
   lidarr:
-    image: lscr.io/linuxserver/lidarr:3.1.6@sha256:840da67c4cb3994238e3d05002851a0ff8f311eb0a37e622720b1e909ee987c9
+    image: lscr.io/linuxserver/lidarr:8.1.2135@sha256:8455e2c2f3a7e0fb56ab4de6be924d81aa441bfe9a740cf110d46b25a39b42ba
     container_name: lidarr
     environment:
       - PUID=${PUID}
