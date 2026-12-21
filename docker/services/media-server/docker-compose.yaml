@@ -91,7 +91,7 @@ services:
         ipv4_address: 172.60.0.15
 
   seerr:
-    image: ghcr.io/seerr-team/seerr:latest@sha256:aadee014b40e28cf9aa4928bc9d1183a6eb08f8c44d543cddc9efdcb16549be2
+    image: ghcr.io/seerr-team/seer:v3.5.2
     init: true
     container_name: seerr
     environment:
@@ -114,7 +114,7 @@ services:
         ipv4_address: 172.60.0.20
 
   bazarr:
-    image: lscr.io/linuxserver/bazarr:latest@sha256:eadd15749fabef3d6a8e4c65488bf71ee4df82e16c8bc7a030abedb0078d3fdb
+    image: lscr.io/linuxserver/bazarr:1.6.3
     container_name: bazarr
     environment:
       - PUID=${PUID}
@@ -132,7 +132,7 @@ services:
         ipv4_address: 172.60.0.16
 
   prowlarr:
-    image: lscr.io/linuxserver/prowlarr:latest@sha256:1aa1afd6c10534389d0659d61108d9a5a983dff0e7e03e39c93b53a64c2df0e0
+    image: lscr.io/linuxserver/prowlarr:version-3.1.0.5799
     container_name: prowlarr
     environment:
       - PUID=${PUID}
