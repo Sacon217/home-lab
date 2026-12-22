@@ -114,7 +114,7 @@ services:
         ipv4_address: 172.60.0.20
 
   bazarr:
-    image: lscr.io/linuxserver/bazarr:1.6.3
+    image: lscr.io/linuxserver/bazarr:1.6.3@sha256:eadd15749fabef3d6a8e4c65488bf71ee4df82e16c8bc7a030abedb0078d3fdb
     container_name: bazarr
     environment:
       - PUID=${PUID}
@@ -132,7 +132,7 @@ services:
         ipv4_address: 172.60.0.16
 
   prowlarr:
-    image: lscr.io/linuxserver/prowlarr:version-3.1.0.5799
+    image: lscr.io/linuxserver/prowlarr:version-3.1.0.5799@sha256:1aa1afd6c10534389d0659d61108d9a5a983dff0e7e03e39c93b53a64c2df0e0
     container_name: prowlarr
     environment:
       - PUID=${PUID}
