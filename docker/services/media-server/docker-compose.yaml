@@ -114,7 +114,7 @@ services:
         ipv4_address: 172.60.0.20
 
   bazarr:
-    image: lscr.io/linuxserver/bazarr:1.6.3@sha256:eadd15749fabef3d6a8e4c65488bf71ee4df82e16c8bc7a030abedb0078d3fdb
+    image: lscr.io/linuxserver/bazarr:1.6.3@sha256:492fc7168d647b0e01d4b1ebe4189f5d860aa67f58672cb91ea92bfd450831d9
     container_name: bazarr
     environment:
       - PUID=${PUID}
