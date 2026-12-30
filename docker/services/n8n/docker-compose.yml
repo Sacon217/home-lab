@@ -5,7 +5,7 @@ networks:
 
 services:
   n8n:
-    image: n8nio/n8n:3.8.0@sha256:5817a5cd561e7b49ccbb706e6cbc900b3dc61803a525d33cfff6b180e2d81609
+    image: n8nio/n8n:3.8.4@sha256:ff3a584e02719880837c9f807ba43dd378ab663e2aaa74769a57f86ea0b78a28
     container_name: n8n
     restart: unless-stopped
     networks:
