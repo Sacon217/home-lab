@@ -1,6 +1,6 @@
 services:
   jellyfin:
-    image: lscr.io/linuxserver/jellyfin:version-12.4ubu2604@sha256:56ebae1f05cf14eee21da9321bc7e00f68c3522ac47091adb38b6104182710b9
+    image: lscr.io/linuxserver/jellyfin:version-12.4ubu2604@sha256:934dee66596a9e6c81ea838cb9c436ca22f6fa34642c2b87ca1b36c8e975e924
     container_name: jellyfin
     environment:
       - PUID=${PUID}
