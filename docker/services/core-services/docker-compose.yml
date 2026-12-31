@@ -14,6 +14,8 @@
       image: pihole/pihole:2026.12.0@sha256:dfc42061ef48df869b8ac128ff7a5d4af021d113419ac1458995f100f870d026
       container_name: pihole
       restart: unless-stopped
+      security_opt:
+        - no-new-privileges:true
       networks:
         private:
           ipv4_address: 172.20.0.2
@@ -48,6 +50,8 @@
       image: jc21/nginx-proxy-manager:2.17.1@sha256:d2af7b6fd844a03d20a4db93d0ec78391d66a87d71682ea84865bbb2493ad7de
       container_name: npm
       depends_on: [pihole]
+      security_opt:
+        - no-new-privileges:true
       networks:
         edge:
         private:
@@ -72,6 +76,8 @@
       image: henrygd/beszel:0.21.2@sha256:b0be90bd4aee2993fde763032a5098ce4386fba43cfe5031ec017b8d9e8c97a2
       container_name: beszel
       restart: unless-stopped
+      security_opt:
+        - no-new-privileges:true
       depends_on: [npm]
       networks:
         - edge
