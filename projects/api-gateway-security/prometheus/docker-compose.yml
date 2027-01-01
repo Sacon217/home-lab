@@ -44,11 +44,7 @@ services:
       - redis
 
   redis:
-<<<<<<< HEAD
-    image: redis:8.12.2
-=======
     image: redis:latest@sha256:f0f308ce3b9a22a57e11df9e8d7fdfc48daf4351c3ca3d2c017a2fb0e9df071a
->>>>>>> de1dba5a21e17216c7d8feb126f03cad6baeafc0
     container_name: redis
     ports:
       - 6379:6379

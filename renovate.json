@@ -11,6 +11,10 @@
     {
       "matchUpdateTypes": ["digest", "pinDigest"],
       "automerge": true
+    },
+    {
+      "matchUpdateTypes": ["patch", "minor"],
+      "automerge": true
     }
   ]
 }
